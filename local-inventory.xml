@@ -3587,12 +3587,6 @@
       <g:price>106.80 USD</g:price>
     </item>
     <item>
-      <g:id>51867</g:id>
-      <g:store_code>12313834437669728221</g:store_code>
-      <g:availability>in_stock</g:availability>
-      <g:price>105.60 USD</g:price>
-    </item>
-    <item>
       <g:id>51868</g:id>
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
@@ -4143,6 +4137,12 @@
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
       <g:price>73.80 USD</g:price>
+    </item>
+    <item>
+      <g:id>52025</g:id>
+      <g:store_code>12313834437669728221</g:store_code>
+      <g:availability>in_stock</g:availability>
+      <g:price>7527.24 TRY</g:price>
     </item>
     <item>
       <g:id>52026</g:id>
@@ -6809,12 +6809,6 @@
       <g:price>8.10 USD</g:price>
     </item>
     <item>
-      <g:id>52663</g:id>
-      <g:store_code>12313834437669728221</g:store_code>
-      <g:availability>in_stock</g:availability>
-      <g:price>256.80 USD</g:price>
-    </item>
-    <item>
       <g:id>52664</g:id>
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
@@ -8121,6 +8115,12 @@
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
       <g:price>5.76 USD</g:price>
+    </item>
+    <item>
+      <g:id>53232</g:id>
+      <g:store_code>12313834437669728221</g:store_code>
+      <g:availability>in_stock</g:availability>
+      <g:price>7994.45 TRY</g:price>
     </item>
     <item>
       <g:id>53233</g:id>
@@ -17015,12 +17015,6 @@
       <g:price>20.40 USD</g:price>
     </item>
     <item>
-      <g:id>54826</g:id>
-      <g:store_code>12313834437669728221</g:store_code>
-      <g:availability>in_stock</g:availability>
-      <g:price>11.04 USD</g:price>
-    </item>
-    <item>
       <g:id>54827</g:id>
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
@@ -17049,6 +17043,12 @@
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
       <g:price>16.80 USD</g:price>
+    </item>
+    <item>
+      <g:id>54832</g:id>
+      <g:store_code>12313834437669728221</g:store_code>
+      <g:availability>in_stock</g:availability>
+      <g:price>46.80 USD</g:price>
     </item>
     <item>
       <g:id>54833</g:id>
@@ -17151,12 +17151,6 @@
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
       <g:price>7.20 USD</g:price>
-    </item>
-    <item>
-      <g:id>54852</g:id>
-      <g:store_code>12313834437669728221</g:store_code>
-      <g:availability>in_stock</g:availability>
-      <g:price>8.88 USD</g:price>
     </item>
     <item>
       <g:id>54853</g:id>
@@ -17609,12 +17603,6 @@
       <g:price>11.40 USD</g:price>
     </item>
     <item>
-      <g:id>54953</g:id>
-      <g:store_code>12313834437669728221</g:store_code>
-      <g:availability>in_stock</g:availability>
-      <g:price>98.40 USD</g:price>
-    </item>
-    <item>
       <g:id>54955</g:id>
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
@@ -17715,6 +17703,12 @@
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
       <g:price>219.60 USD</g:price>
+    </item>
+    <item>
+      <g:id>54985</g:id>
+      <g:store_code>12313834437669728221</g:store_code>
+      <g:availability>in_stock</g:availability>
+      <g:price>4.32 USD</g:price>
     </item>
     <item>
       <g:id>54987</g:id>
@@ -17877,6 +17871,12 @@
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
       <g:price>7.08 USD</g:price>
+    </item>
+    <item>
+      <g:id>55029</g:id>
+      <g:store_code>12313834437669728221</g:store_code>
+      <g:availability>in_stock</g:availability>
+      <g:price>76.80 USD</g:price>
     </item>
     <item>
       <g:id>55030</g:id>
@@ -19517,12 +19517,6 @@
       <g:price>10.68 USD</g:price>
     </item>
     <item>
-      <g:id>55470</g:id>
-      <g:store_code>12313834437669728221</g:store_code>
-      <g:availability>in_stock</g:availability>
-      <g:price>72.36 USD</g:price>
-    </item>
-    <item>
       <g:id>55471</g:id>
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
@@ -20417,12 +20411,6 @@
       <g:price>342.62 TRY</g:price>
     </item>
     <item>
-      <g:id>55969</g:id>
-      <g:store_code>12313834437669728221</g:store_code>
-      <g:availability>in_stock</g:availability>
-      <g:price>4921.26 TRY</g:price>
-    </item>
-    <item>
       <g:id>55970</g:id>
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
@@ -20603,6 +20591,12 @@
       <g:price>1308.18 TRY</g:price>
     </item>
     <item>
+      <g:id>56026</g:id>
+      <g:store_code>12313834437669728221</g:store_code>
+      <g:availability>in_stock</g:availability>
+      <g:price>716.39 TRY</g:price>
+    </item>
+    <item>
       <g:id>56027</g:id>
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
@@ -20763,6 +20757,12 @@
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
       <g:price>261.64 TRY</g:price>
+    </item>
+    <item>
+      <g:id>56069</g:id>
+      <g:store_code>12313834437669728221</g:store_code>
+      <g:availability>in_stock</g:availability>
+      <g:price>809.83 TRY</g:price>
     </item>
     <item>
       <g:id>56070</g:id>
@@ -81263,12 +81263,6 @@
       <g:price>329.94 TRY</g:price>
     </item>
     <item>
-      <g:id>69165</g:id>
-      <g:store_code>12313834437669728221</g:store_code>
-      <g:availability>in_stock</g:availability>
-      <g:price>444.53 TRY</g:price>
-    </item>
-    <item>
       <g:id>69166</g:id>
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
@@ -81765,12 +81759,6 @@
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
       <g:price>235.90 TRY</g:price>
-    </item>
-    <item>
-      <g:id>69283</g:id>
-      <g:store_code>12313834437669728221</g:store_code>
-      <g:availability>in_stock</g:availability>
-      <g:price>65.20 TRY</g:price>
     </item>
     <item>
       <g:id>69284</g:id>
@@ -83757,6 +83745,12 @@
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
       <g:price>238.80 USD</g:price>
+    </item>
+    <item>
+      <g:id>69651</g:id>
+      <g:store_code>12313834437669728221</g:store_code>
+      <g:availability>in_stock</g:availability>
+      <g:price>144.00 USD</g:price>
     </item>
     <item>
       <g:id>69652</g:id>
