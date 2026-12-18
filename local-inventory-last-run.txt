@@ -1,11 +1,11 @@
-Tarih (UTC): 2026-12-18 05:29:46
+Tarih (UTC): 2026-12-18 12:53:39
 Donusturme sonucu: success
-Commit: 91b8060f106fded361ad56adba94a4d11f1e9690
+Commit: c42c7a3f274244a9850392bcdd50c54d64f0f88e
 
 Ticimax XML indiriliyor...
 UYARI: Ticimax XML'de sayisal stok alani bulunamadi. Google'a quantity gonderilmedi; mevcut availability ve fiyat akisi korundu. Kaynak alanlar: additionalimagelink, availability, brand, condition, description, googleproductcategory, id, identifierexists, imagelink, link, mpn, price, producttype, shipping, title.
-Tamamlandi: 14011 urun yazildi.
-Stok adedi bulunan: 0; bulunmayan: 14011
-Stokta: 14011; sinirli stokta: 0
+Tamamlandi: 14010 urun yazildi.
+Stok adedi bulunan: 0; bulunmayan: 14010
+Stokta: 14010; sinirli stokta: 0
 XML'e eklenmeyen stokta olmayan: 197
 Dosya: local-inventory.xml
