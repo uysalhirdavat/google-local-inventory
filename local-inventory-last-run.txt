@@ -1,6 +1,6 @@
-Tarih (UTC): 2026-12-20 21:42:09
+Tarih (UTC): 2026-12-21 05:47:40
 Donusturme sonucu: success
-Commit: 250c9be136b25ca7e2a03f05b2d896eec0ee8e84
+Commit: 98707cd67c1c827e7b9fdc7db85bcd3d0173e157
 
 Ticimax XML indiriliyor...
 UYARI: Ticimax XML'de sayisal stok alani bulunamadi. Google'a quantity gonderilmedi; mevcut availability ve fiyat akisi korundu. Kaynak alanlar: additionalimagelink, availability, brand, condition, description, googleproductcategory, id, identifierexists, imagelink, link, mpn, price, producttype, shipping, title.
