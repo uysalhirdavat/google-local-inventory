@@ -84178,5 +84178,17 @@
       <g:availability>in_stock</g:availability>
       <g:price>16270.00 TRY</g:price>
     </item>
+    <item>
+      <g:id>69819</g:id>
+      <g:store_code>12313834437669728221</g:store_code>
+      <g:availability>in_stock</g:availability>
+      <g:price>11150.00 TRY</g:price>
+    </item>
+    <item>
+      <g:id>69820</g:id>
+      <g:store_code>12313834437669728221</g:store_code>
+      <g:availability>in_stock</g:availability>
+      <g:price>7580.00 TRY</g:price>
+    </item>
   </channel>
 </rss>
