@@ -65378,13 +65378,13 @@
       <g:id>66545</g:id>
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
-      <g:price>350.00 TRY</g:price>
+      <g:price>370.00 TRY</g:price>
     </item>
     <item>
       <g:id>66546</g:id>
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
-      <g:price>300.00 TRY</g:price>
+      <g:price>320.00 TRY</g:price>
     </item>
     <item>
       <g:id>66547</g:id>
@@ -75482,7 +75482,7 @@
       <g:id>70170</g:id>
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
-      <g:price>7025.00 TRY</g:price>
+      <g:price>7100.00 TRY</g:price>
     </item>
     <item>
       <g:id>70171</g:id>
@@ -75512,13 +75512,37 @@
       <g:id>70175</g:id>
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
-      <g:price>7025.00 TRY</g:price>
+      <g:price>7100.00 TRY</g:price>
     </item>
     <item>
       <g:id>70176</g:id>
       <g:store_code>12313834437669728221</g:store_code>
       <g:availability>in_stock</g:availability>
       <g:price>550000.10 TRY</g:price>
+    </item>
+    <item>
+      <g:id>70177</g:id>
+      <g:store_code>12313834437669728221</g:store_code>
+      <g:availability>in_stock</g:availability>
+      <g:price>550000.10 TRY</g:price>
+    </item>
+    <item>
+      <g:id>70178</g:id>
+      <g:store_code>12313834437669728221</g:store_code>
+      <g:availability>in_stock</g:availability>
+      <g:price>580000.10 TRY</g:price>
+    </item>
+    <item>
+      <g:id>70179</g:id>
+      <g:store_code>12313834437669728221</g:store_code>
+      <g:availability>in_stock</g:availability>
+      <g:price>7100.00 TRY</g:price>
+    </item>
+    <item>
+      <g:id>70180</g:id>
+      <g:store_code>12313834437669728221</g:store_code>
+      <g:availability>in_stock</g:availability>
+      <g:price>8220.00 TRY</g:price>
     </item>
   </channel>
 </rss>
